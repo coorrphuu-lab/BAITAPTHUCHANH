@@ -32,6 +32,11 @@
 				<h1 class="page-header"> Danh sách sản phẩm </h1>
 			</div><!-- /.col -->
 
+			<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+				<h2>Slide sản phẩm</h2>
+				<?php include '../model/slide.php'; ?>
+			</div><!-- /.col -->
+
 			<table class="table table-striped table-bordered table-hover" id="dataTables-example">
 				<thead>
 					<tr align="center">
